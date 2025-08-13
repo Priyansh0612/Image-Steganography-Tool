@@ -1,0 +1,11 @@
+# Core dependencies
+opencv-python==4.11.0.86  # Image processing and steganography
+numpy==2.2.3             # Array operations for LSB manipulation
+pycryptodome==3.21.0     # AES-256 encryption/decryption and PBKDF2
+
+# GUI dependencies
+Pillow==10.3.0           # ImageTk support and image processing
+tk==0.1.0                # GUI framework (usually bundled with Python)
+
+# Integrity verification
+cffi==1.16.0             # Cryptography backend
